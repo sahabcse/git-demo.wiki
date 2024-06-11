@@ -27,20 +27,20 @@ Github.com is a website that hosts git repositories on a remote server
 		Download and install the git software based upon the OS
 **Basic Git Commands**
 Setup:
-git config --global user.name "Your Name"
-git config --global user.email "your.email@example.com"
+* git config --global user.name "Your Name"
+* git config --global user.email "your.email@example.com"
 **Creating a Repository:**
-git init
+* git init
 **Cloning a Repository:**
-git clone <repository_url>
+* git clone <repository_url>
 **Basic Workflow:**
-git add <file>
-git commit -m "Commit message"
-git push
-git pull
+* git add <file>
+* git commit -m "Commit message"
+* git push
+* git pull
 **Status **
-git log - command shows the details information
-git status - Viewing the status
+* git log - command shows the details information
+* git status - Viewing the status
 
 
 # Connecting git with Github
