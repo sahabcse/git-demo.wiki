@@ -22,11 +22,11 @@ Github.com is a website that hosts git repositories on a remote server
                 * Access control and collaboration features.
                 * Integrates with many tools and services.
 
-# Setting up git?
+# Setting up git
 
 		Download and install the git software based upon the OS
 **Basic Git Commands**
-Setup:
+
 * git config --global user.name "Your Name"
 * git config --global user.email "your.email@example.com"
 **Creating a Repository:**
