@@ -1,4 +1,4 @@
-# What is git?
+# What is git
 
 Git is a Version Control System (VCS) designed to make it easier to have multiple versions of a code base, 
 sometimes across multiple developers or teams. It allows you to see changes you make to your code and easily 
@@ -13,7 +13,7 @@ revert them.
                 * Lightweight
                 Efficient and quick operations.
 
-# what is Github?
+# what is Github
 
 Github.com is a website that hosts git repositories on a remote server
 
