@@ -45,10 +45,8 @@ Github.com is a website that hosts git repositories on a remote server
 
 # Connecting git with Github
 
-In order to prevent having to enter your password each time you push up to Github, you must configure git and Github to recognize 
-Secured Shell (SSH) keys that you generate.
-To generate the token-based authentication >> go to your profile >> settings >> Developer setting >> Tokens >> crate a new Personal 
-access tokens
+* To generate the token-based authentication >> go to your profile >> settings >> Developer setting >> Tokens >> crate a new Personal 
+  access tokens
 	
 # Git environment
 		
