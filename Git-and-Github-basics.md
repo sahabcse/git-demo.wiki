@@ -25,33 +25,31 @@ Github.com is a website that hosts git repositories on a remote server
 # Setting up git?
 
 		Download and install the git software based upon the OS
-# Basic Git Commands
+**Basic Git Commands**
 Setup:
 git config --global user.name "Your Name"
 git config --global user.email "your.email@example.com"
-# Creating a Repository:
+**Creating a Repository:**
 git init
-# Cloning a Repository:
+**Cloning a Repository:**
 git clone <repository_url>
-# Basic Workflow:
+**Basic Workflow:**
 git add <file>
 git commit -m "Commit message"
 git push
 git pull
-# Status 
+**Status **
 git log - command shows the details information
 git status - Viewing the status
 
 
 # Connecting git with Github
 
-		In order to prevent having to enter your password each time you push up to Github, you must configure git and Github to recognize 
-		Secured Shell (SSH) keys that you generate.
-                To generate the token-based authentication >> go to your profile >> settings >> Developer setting >> Tokens >> crate a new Personal 
-                access tokens
-# Git information
-
-		
+In order to prevent having to enter your password each time you push up to Github, you must configure git and Github to recognize 
+Secured Shell (SSH) keys that you generate.
+To generate the token-based authentication >> go to your profile >> settings >> Developer setting >> Tokens >> crate a new Personal 
+access tokens
+	
 # Git environment
 		
 		* Git has 3 places to move the files
