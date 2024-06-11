@@ -45,9 +45,9 @@ Github.com is a website that hosts git repositories on a remote server
 
 # Connecting git with Github
 
-* To generate the token-based authentication >> 
-  Go to your profile >> settings >> Developer setting >> Tokens >> crate a new Personal 
-  access tokens
+* To generate the token-based authentication 
+  * Go to your profile >> settings >> Developer setting >> Tokens >> crate a new Personal 
+    access tokens
 	
 # Git environment
 		
