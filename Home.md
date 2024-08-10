@@ -11,13 +11,43 @@
 # what is Github?
 		Github.com is a website that hosts git repositories on a remote server
 
-		Hosting repositories on Github facilitates the sharing of codebases among teams by providing a GUI to easily fork or clone repos to a local machine
+* Git is not the same as GitHub.
+* GitHub makes tools that use Git.
+* GitHub is the largest host of source code in the world, and has been owned by Microsoft since 2018.		
+
+# What does Git do
+* Manage projects with Repositories
+* Clone a project to work on a local copy
+* Control and track changes with Staging and Committing
+* Branch and Merge to allow for work on different parts and versions of a project
+* Pull the latest version of the project to a local copy
+* Push local updates to the main project
+
+
+# Working with Git
+* Initialize Git on a folder, making it a Repository
+* Git now creates a hidden folder to keep track of changes in that folder
+* When a file is changed, added or deleted, it is considered modified
+* You select the modified files you want to Stage
+* The Staged files are Committed, which prompts Git to store a permanent snapshot of the files
+* Git allows you to see the full history of every commit.
+* You can revert back to any previous commit.
+* Git does not store a separate copy of every file in every commit, but keeps track of changes made in each commit!
+
+# Using Git with Command Line
+To start using Git, we are first going to open up our Command shell.
+
+For Windows, you can use Git bash, which comes included in Git for Windows. For Mac and Linux you can use the built-in terminal.
+
+The first thing we need to do, is to check if Git is properly installed:
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git-version.png?raw=true)
+
 
 # Setting up git?
 
 		Download and install the git software based upon the OS
 		git config --global user.name
-		git config --global user.emaili
+		git config --global user.email
 
 # Connecting git with Github
 
