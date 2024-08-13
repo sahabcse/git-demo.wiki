@@ -99,13 +99,15 @@ By adding clear messages to each commit, it is easy for yourself (and others) to
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20stages1.jpg)
 
 		git status - Viewing the status
+# Git information
+
+		git log - command shows the details information
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20log.jpg)
 
 # Connecting git with Github
 
 		In order to prevent having to enter your password each time you push up to Github, you must configure git and Github to recognize 
 		Secured Shell (SSH) keys that you generate.
 
-# Git information
 
-		git log - command shows the details information
 
