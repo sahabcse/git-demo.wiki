@@ -104,6 +104,21 @@ By adding clear messages to each commit, it is easy for yourself (and others) to
 		git log - command shows the details information
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20log.jpg)
 
+# Git Help
+If you are having trouble remembering commands or options for commands, you can use Git help.
+
+There are a couple of different ways you can use the help command in command line:
+
+* git command -help -  See all the available options for the specific command
+* git help --all -  See all possible commands
+
+# Git Branch
+In Git, a branch is a new/separate version of the main repository.
+* Branches allow you to work on different parts of a project without impacting the main branch.
+* When the work is complete, a branch can be merged with the main project.
+* You can even switch between branches and work on different projects without them interfering with each other.
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch.jpg)
+
 # Connecting git with Github
 
 		In order to prevent having to enter your password each time you push up to Github, you must configure git and Github to recognize 
