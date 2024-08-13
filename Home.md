@@ -48,6 +48,9 @@ The first thing we need to do, is to check if Git is properly installed:
 		Download and install the git software based upon the OS
 		git config --global user.name
 		git config --global user.email
+# Creating Git Folder
+Now, let's create a new folder for our project, Once you have navigated to the correct folder, you can initialize Git on that folder:
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20dir%20add%20and%20init.png)
 
 # Connecting git with Github
 
