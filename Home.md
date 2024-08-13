@@ -119,6 +119,10 @@ In Git, a branch is a new/separate version of the main repository.
 * You can even switch between branches and work on different projects without them interfering with each other.
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch.jpg)
 
+# Git Branch Merge
+The git merge command is used in Git to combine the changes from two different branches into a single branch. This is typically used when you've finished working on a feature or a set of changes on a feature branch and you want to integrate those changes back into the main branch or another branch.
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20merge.jpg)
+
 # Connecting git with Github
 
 		In order to prevent having to enter your password each time you push up to Github, you must configure git and Github to recognize 
