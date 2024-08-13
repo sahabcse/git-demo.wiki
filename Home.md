@@ -52,6 +52,10 @@ The first thing we need to do, is to check if Git is properly installed:
 Now, let's create a new folder for our project, Once you have navigated to the correct folder, you can initialize Git on that folder:
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20dir%20add%20and%20init.png)
 
+# Git Adding New Files
+Create a new file using your favorite text editor. Then save or move it to the folder you just created.
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20file%20create.png)
+
 # Connecting git with Github
 
 		In order to prevent having to enter your password each time you push up to Github, you must configure git and Github to recognize 
