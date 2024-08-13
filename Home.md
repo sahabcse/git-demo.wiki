@@ -56,6 +56,50 @@ Now, let's create a new folder for our project, Once you have navigated to the c
 Create a new file using your favorite text editor. Then save or move it to the folder you just created.
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20file%20create.png)
 
+Then we check the Git status and see if it is a part of our repo:
+
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20tracked.jpg)
+
+Now Git is aware of the file, but has not added it to our repository!
+
+Files in your Git repository folder can be in one of 2 states:
+
+* Tracked - files that Git knows about and are added to the repository
+* Untracked - files that are in your working directory, but not added to the repository
+When you first add files to an empty repository, they are all untracked. To get Git to track them, you need to stage them, or add them to the staging environment.
+
+# Git environment
+		
+		Git has 3 places to move the files
+		1) Working
+		2) Staging
+		3) Commit
+
+One of the core functions of Git is the concepts of the Staging Environment, and the Commit.
+
+As you are working, you may be adding, editing and removing files. But whenever you hit a milestone or finish a part of the work, you should add the files to a Staging Environment.
+
+Staged files are files that are ready to be committed to the repository you are working on.
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20stage.jpg)
+
+Since we have finished our work, we are ready move from stage to commit for our repo.
+
+Adding commits keep track of our progress and changes as we work. Git considers each commit change point or "save point". It is a point in the project you can go back to if you find a bug, or want to make a change.
+
+When we commit, we should always include a message.
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20commit.jpg)
+
+By adding clear messages to each commit, it is easy for yourself (and others) to see what has changed and when.
+		
+		Tracked files
+		Unmodifies - Files haven't changed since the last commit
+		Modified - Files have been changed 
+		Staged - File moved into stage environment
+
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20stages1.jpg)
+
+		git status - Viewing the status
+
 # Connecting git with Github
 
 		In order to prevent having to enter your password each time you push up to Github, you must configure git and Github to recognize 
@@ -65,20 +109,3 @@ Create a new file using your favorite text editor. Then save or move it to the f
 
 		git log - command shows the details information
 
-# Git environment
-		
-		Git has 3 places to move the files
-		1) Working
-		2) Staging
-		3) Commit
-
-		File states
-		1) Tracked - Files are exsist in the previous snapshot or commit
-		2) Untracked - New files added since the last commit
-		
-		Tracked files
-		Unmodifies - Files haven't changed since the last commit
-		Modified - Files have been changed 
-		Staged - File moved into stage environment
-
-		git status - Viewing the status
