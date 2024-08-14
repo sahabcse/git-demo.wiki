@@ -136,6 +136,18 @@ P* ush an existing repository from the command line
 
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20remote1.jpg)
 
+# Git Push to GitHub
+Push Changes to GitHub
+Let's try making some changes to our local git and pushing them to GitHub.
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20push.jpg)
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20push1.jpg)
+
+# Git Pull
+Pull is a combination of fetch and merge. It is used to pull all changes from a remote repository into the branch you are working on.
+Git Fetch - fetch gets all the change history of a tracked branch/repo
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20fetch1.jpg)
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20pull.jpg)
+
 # Connecting git with Github
 
 		In order to prevent having to enter your password each time you push up to Github, you must configure git and Github to recognize 
