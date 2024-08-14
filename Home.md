@@ -127,14 +127,14 @@ The git merge command is used in Git to combine the changes from two different b
 Create a Repository on GitHub
 Now that you have made a GitHub account, sign in, and create a new Repo:
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/github%20repo.jpg)
-Push an existing repository from the command line
-git remote add origin https://github.com/sahabcse/Project-demo.git
-git branch -M main
-git push -u origin main
+P* ush an existing repository from the command line
+* git remote add origin https://github.com/sahabcse/Project-demo.git
+* git branch -M main
+* git push -u origin main
 
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20remote.jpg)
 
-https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20remote1.jpg
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20remote1.jpg)
 
 # Connecting git with Github
 
