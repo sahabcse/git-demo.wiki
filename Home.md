@@ -164,11 +164,7 @@ Let's try making some changes to our local git and pushing them to GitHub.
 
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch8.jpg)
 
-
-# Connecting git with Github
-
-		In order to prevent having to enter your password each time you push up to Github, you must configure git and Github to recognize 
-		Secured Shell (SSH) keys that you generate.
-
-
-
+* Git Push Branch to GitHub
+Let's try to create a new local branch, and push that to GitHub.
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/github%20push1.jpg)
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/github%20push2.jpg)
