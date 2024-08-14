@@ -143,10 +143,25 @@ Let's try making some changes to our local git and pushing them to GitHub.
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20push1.jpg)
 
 # Git Pull
-Pull is a combination of fetch and merge. It is used to pull all changes from a remote repository into the branch you are working on.
-Git Fetch - fetch gets all the change history of a tracked branch/repo
+* Pull is a combination of fetch and merge. It is used to pull all changes from a remote repository into the branch you are working on.
+* Git Fetch - fetch gets all the change history of a tracked branch/repo
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20fetch1.jpg)
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20pull.jpg)
+
+# GitHub Branch
+* Create a New Branch on GitHub
+* On GitHub, access your repository and click the "master" branch button.
+* There you can create a new Branch. Type in a descriptive name, and click Create branch:
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/github%20branch.jpg)
+* The branch should now be created and active. You can confirm which branch you are working on by looking at the branch button.
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch1.jpg)
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch2.jpg)
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch3.jpg)
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch4.jpg)
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch5.jpg)
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch6.jpg)
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch7.jpg)
+
 
 # Connecting git with Github
 
