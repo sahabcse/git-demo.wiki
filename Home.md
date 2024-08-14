@@ -162,6 +162,8 @@ Let's try making some changes to our local git and pushing them to GitHub.
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch6.jpg)
 ![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch7.jpg)
 
+![](https://github.com/sahabcse/git-demo/blob/main/basics/Images/git%20branch8.jpg)
+
 
 # Connecting git with Github
 
